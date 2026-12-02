@@ -1,0 +1,5 @@
+1 hour - devops lecture - DevOps syllabus
+2 hours - aws and git setup
+2 hours - DSA
+2 hours - web dev
+1 hour - IP adress and URL
