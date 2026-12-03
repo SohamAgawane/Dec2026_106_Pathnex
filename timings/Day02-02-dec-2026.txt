@@ -1,0 +1,4 @@
+3 hour - DevOps Lecture
+2 hour - linux command practice
+2 hour - DSA
+2 hour - Development
