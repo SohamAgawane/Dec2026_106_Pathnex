@@ -1,0 +1,7 @@
+DevOps - 
+1. Linux File System: Learned absolute vs relative paths, find, grep, inodes, hard links and soft links.
+2. File Permissions & Compression: Learned chmod, chown, umask, tar, gzip, zip and file permission numbers (4, 2, 1).
+
+React: Revised React Hooks and learned Context API for sharing state across components.
+
+DSA: Practised and solved DSA problems to improve problem-solving and logical thinking.
